@@ -1,3 +1,3 @@
 * [[Home]]
-* [Design Decisions]
-* * [Pages and Modals]
+* [[Design Decisions]]
+ * [[Pages and Modals]]
