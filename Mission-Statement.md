@@ -1,0 +1,1 @@
+The official mission statement is coming, but the purpose of this application is to home lost/homeless pets.
