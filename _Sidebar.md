@@ -1,4 +1,5 @@
 * [[Home]] 
+  * [[Application Information]]
 * [[Design Decisions]]
   * [[Pages and Modals]]
   * [[Wireframes]]
