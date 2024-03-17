@@ -1,5 +1,6 @@
 * [[Home]] 
-  * [[Application Information]]
+  * [[Application Info]]
+  * [[Mission Statement]]
 * [[Design Decisions]]
   * [[Pages and Modals]]
   * [[Wireframes]]
